@@ -2,9 +2,7 @@
 
 API per tornar dades sobre naixements per any i gènere al poble de Dos Rius
 
-Actualment en producció a:
-
-### http://api.msv-22.com/api/{paràmetre}/{valor}
+Actualment en producció.
 
 
 ## Funcionament:
